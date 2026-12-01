@@ -1,0 +1,27 @@
+main {
+    margin: 0 10px;
+}
+
+article {
+    border: 1px solid black;
+    padding: 12px;
+    margin-bottom: 10px;
+    display: flow-root;
+}
+
+article p {
+    font-size: 1.25em;
+}
+
+article img {
+    width: 210px;
+    margin: 0 10px;
+}
+
+article:nth-child(2n) img {
+    float: left;
+}
+
+article:nth-child(2n+1) img {
+    float: right;
+}

@@ -1,0 +1,58 @@
+/* Schrijf hier je CSS. */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f0e9;
+    color: #42382e;
+    margin: 0;
+}
+
+header {
+    background-color: #563b29;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #79543a;
+
+}
+
+nav ul li {
+    text-align: center;
+    display: inline-block;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+nav ul li a:hover {
+    background-color: #986b47;
+}
+
+main {
+    padding: 25px;
+    border: 2px, #c9b8a5;
+    border-radius: 15px;
+    background-color: white;
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+
+h2 p section { /* cursief */
+ ;
+}
+
+.status {
+    color: green;
+}
+.status.full {
+    color: red;
+}
+
+/* margin links en rechts 20px en de inhoudsbreedte van de main is 460px plus een rand van 2px en padding van 25px
+word dit 20 +20 + 460 + 2 + 2 + 25 + 25 = 554 pixels breed
+ */

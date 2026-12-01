@@ -1,0 +1,152 @@
+* {
+    box-sizing: border-box;
+}
+/* ALGEMENE OPMAAK */
+body {
+    width: 95%;
+    margin: auto;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* TOP */
+body > div:nth-of-type(1) {
+    height: 200px;
+    position: relative;
+    background-image: url("labo9/Opdracht_Airbus/images/bgsky3.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    color: darkblue;
+}
+
+body > div:nth-of-type(1) p:first-child {
+    font-size: 300%;
+    font-weight: bold;
+    font-style: italic;
+    margin: 0;
+}
+
+body > div:nth-of-type(1) p:nth-child(2) {
+    font-size: 240%;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+body > div:nth-of-type(1) img {
+    position: absolute;
+    right: 250px;
+    bottom: 60px;
+    z-index: 2;
+}
+
+/* NEWS */
+body > div:nth-of-type(2) {
+    float: right;
+    width: 25%;
+    background-color: #dddddd;
+    border: 1px solid #999999;
+}
+
+body > div:nth-of-type(2) h3 {
+    color: white;
+    background-color: blue;
+    text-align: center;
+    font-size: 120%;
+    margin: 10px 0;
+}
+
+body > div:nth-of-type(2) p {
+    color: #666666;
+    font-size: 90%;
+    margin: 10px;
+}
+
+/* MAIN */
+body > div:nth-of-type(3) {
+    float: left;
+    width: 75%;
+}
+
+/* LOGO */
+body > div:nth-of-type(3) > div:nth-of-type(1) {
+    float: left;
+    width: 25%;
+}
+
+body > div:nth-of-type(3) > div:nth-of-type(1) img {
+    margin: 20px;
+}
+
+/* INTRODUCTION */
+body > div:nth-of-type(3) > div:nth-of-type(2) {
+    float: right;
+    width: 75%;
+    background-color: white;
+    color: black;
+    text-align: justify;
+}
+
+body > div:nth-of-type(3) > div:nth-of-type(2) p {
+    margin: 20px 30px 20px 0;
+    font-size: 90%;
+}
+
+body > div:nth-of-type(3) > div:nth-of-type(2) span {
+    color: blue;
+    font-weight: bold;
+    font-style: italic;
+}
+
+/* GALLERY */
+body > div:nth-of-type(3) > div:nth-of-type(3) {
+    clear: both;
+    display: grid;
+    grid-template-columns: repeat(3, 180px);
+    gap: 20px;
+    padding: 20px;
+    background-color: #999999;
+}
+
+.foto {
+    width: 180px;
+    height: 180px;
+    padding: 10px;
+    border: 1px dashed white;
+    background-color: white;
+}
+
+.foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* BOTTOM */
+body > div:nth-of-type(4) {
+    clear: both;
+    display: flex;
+    background-color: #666666;
+    color: white;
+    padding-left: 120px;
+    line-height: 2em;
+}
+
+body > div:nth-of-type(4) > div {
+    width: 50%;
+}
+
+body > div:nth-of-type(4) a {
+    color: white;
+}
+
+body > div:nth-of-type(4) a:hover {
+    color: red;
+}
+
+/* COPYRIGHT */
+body > div:nth-of-type(5) {
+    clear: both;
+    text-align: center;
+    color: black;
+    background-color: white;
+}
